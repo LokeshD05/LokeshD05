@@ -1,8 +1,7 @@
 
 Hi 👋, I'm Lokesh Dhakad  
 
-🎓 BTech CSE student  
-💻 Aspiring Web Developer  
+🎓 BTech CSE student    
 
 I believe in learning by building, breaking, and fixing things.  
 I focus on fundamentals, clean structure, and asking *why* before *how*.  
